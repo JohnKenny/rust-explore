@@ -18,7 +18,7 @@ fn greet(mut s: String) -> String{
 }
 
 // default return type of function is called unit -> ()
-fn run(x:i32, y:f64) -> (){
+fn run(x:i32, y:f64) -> () {
     println!("{x}, {y}");
 }
 
